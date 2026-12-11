@@ -117,7 +117,8 @@ I'm open to collaborating on open-source software, developer tools, networking a
 <img src="https://github.githubassets.com/images/modules/profile/achievements/galaxy-brain-default.png" width="48" alt="Galaxy Brain" />&nbsp;
 <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="48" alt="Quickdraw" />&nbsp;
 <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="48" alt="Pull Shark" />&nbsp;
-<img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="48" alt="YOLO" />
+<img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="48" alt="YOLO" />&nbsp;
+<img src="https://github.githubassets.com/images/modules/profile/achievements/starstruck-default.png" width="48" alt="Starstruck" />
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:164E63,100:0891B2&amp;height=100&amp;section=footer" alt="" />
 
