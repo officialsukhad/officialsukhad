@@ -39,20 +39,7 @@ I'm a developer from India who enjoys working across software development, Linux
 - **Systems & infrastructure:** Experience with Linux, server administration, web hosting and cloud deployments.
 - **Open source:** Interested in collaborative development, version control and contributing to developer communities.
 
-## `03 / GitHub achievements`
-
-<div align="center">
-
-  <img src="https://github.githubassets.com/images/modules/profile/achievements/galaxy-brain-default.png" width="100" alt="Galaxy Brain" title="Galaxy Brain" />&nbsp;&nbsp;
-  <img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="100" alt="Quickdraw" title="Quickdraw" />&nbsp;&nbsp;
-  <img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="100" alt="Pull Shark" title="Pull Shark" />&nbsp;&nbsp;
-  <img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="100" alt="YOLO" title="YOLO" />
-
-  **Galaxy Brain · Quickdraw · Pull Shark · YOLO**
-
-</div>
-
-## `04 / Technology arsenal`
+## `03 / Technology arsenal`
 
 <div align="center">
 
@@ -117,7 +104,7 @@ I'm a developer from India who enjoys working across software development, Linux
 
 </div>
 
-## `05 / Let's connect`
+## `04 / Let's connect`
 
 <div align="center">
 
@@ -126,6 +113,11 @@ I'm open to collaborating on open-source software, developer tools, networking a
 **[Portfolio](https://www.sukhad.online) · [LinkedIn](https://www.linkedin.com/in/sukhadsahay) · [Email me](mailto:me@sukhad.online)**
 
 *Build with purpose. Keep learning. Make every commit count.*
+
+<img src="https://github.githubassets.com/images/modules/profile/achievements/galaxy-brain-default.png" width="48" alt="Galaxy Brain" />&nbsp;
+<img src="https://github.githubassets.com/images/modules/profile/achievements/quickdraw-default.png" width="48" alt="Quickdraw" />&nbsp;
+<img src="https://github.githubassets.com/images/modules/profile/achievements/pull-shark-default.png" width="48" alt="Pull Shark" />&nbsp;
+<img src="https://github.githubassets.com/images/modules/profile/achievements/yolo-default.png" width="48" alt="YOLO" />
 
 <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0D1117,50:164E63,100:0891B2&amp;height=100&amp;section=footer" alt="" />
 
